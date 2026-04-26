@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>RACINE — organic café | 都会の根、ここに。</title>
+<meta name="description" content="表参道の路地裏に佇む、オーガニックカフェ Racine（ラシーヌ）。土・光・植物。都会のオアシスで、根とつながる時間を。" />
+<meta name="theme-color" content="#FAF5E4" />
+
+<link rel="icon" type="image/png" href="images/logo_racine_color.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&family=Italiana&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============== GRAIN OVERLAY ============== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============== CUSTOM CURSOR ============== -->
+<div class="cursor" aria-hidden="true">
+  <div class="cursor__ring"></div>
+  <div class="cursor__dot"></div>
+</div>
+
+<!-- ============== TOP NAV ============== -->
+<header class="nav" data-reveal>
+  <a class="nav__brand" href="#top" aria-label="Racine ホームへ">
+    <img src="images/logo_racine_color.png" alt="Racine organic café" />
+  </a>
+
+  <nav class="nav__menu" aria-label="グローバルナビゲーション">
+    <a href="#concept"><span>01</span> Concept</a>
+    <a href="#roots"><span>02</span> Philosophy</a>
+    <a href="#menu"><span>03</span> Menu</a>
+    <a href="#place"><span>04</span> Place</a>
+    <a href="#visit"><span>05</span> Visit</a>
+  </nav>
+
+  <a class="nav__cta" href="#visit">
+    <span class="nav__cta-text">Reserve a table</span>
+    <span class="nav__cta-arrow" aria-hidden="true">→</span>
+  </a>
+</header>
+
+<main id="top">
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+
+  <!-- vertical side label -->
+  <div class="hero__side" aria-hidden="true">
+    <span>est. 2024 — Aoyama, Tokyo</span>
+  </div>
+  <div class="hero__side hero__side--right" aria-hidden="true">
+    <span>N 35.6629°  /  E 139.7128°</span>
+  </div>
+
+  <!-- floating botanical SVG -->
+  <svg class="leaf leaf--a" viewBox="0 0 200 320" aria-hidden="true">
+    <path d="M100,10 C160,80 170,200 100,310 C30,200 40,80 100,10 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    <path d="M100,10 L100,310" stroke="currentColor" stroke-width="1" />
+    <path d="M100,60 Q140,90 150,130" fill="none" stroke="currentColor" stroke-width="0.8"/>
+    <path d="M100,60 Q60,90 50,130" fill="none" stroke="currentColor" stroke-width="0.8"/>
+    <path d="M100,130 Q145,160 155,210" fill="none" stroke="currentColor" stroke-width="0.8"/>
+    <path d="M100,130 Q55,160 45,210" fill="none" stroke="currentColor" stroke-width="0.8"/>
+  </svg>
+
+  <svg class="leaf leaf--b" viewBox="0 0 220 360" aria-hidden="true">
+    <path d="M110,10 C175,90 190,230 110,350 C30,230 45,90 110,10 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M110,10 L110,350" stroke="currentColor" stroke-width="0.8" />
+  </svg>
+
+  <svg class="leaf leaf--c" viewBox="0 0 180 280" aria-hidden="true">
+    <ellipse cx="90" cy="140" rx="60" ry="130" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M90,10 L90,270" stroke="currentColor" stroke-width="0.8" />
+  </svg>
+
+  <div class="hero__inner">
+
+    <p class="eyebrow" data-reveal>
+      <span class="dot"></span> An urban oasis since <em>2024</em>
+    </p>
+
+    <h1 class="hero__title">
+      <span class="line"><span data-reveal-char>R</span><span data-reveal-char>a</span><span data-reveal-char>c</span><span data-reveal-char>i</span><span data-reveal-char>n</span><span data-reveal-char>e</span></span>
+      <span class="line line--italic"><em data-reveal>— rooted slowly</em></span>
+    </h1>
+
+    <p class="hero__lead" data-reveal data-reveal-delay="600">
+      フランス語で「根」。<br/>
+      土に深く伸びる根のように、ひと杯のコーヒー、ひと皿の野菜から、<br/>
+      街と人とがゆっくり繋がる場所を。
+    </p>
+
+    <div class="hero__meta" data-reveal data-reveal-delay="900">
+      <div class="hero__meta-item">
+        <span class="num">100</span>
+        <span class="label">樹齢100年の<br/>無垢材カウンター</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="num">19</span>
+        <span class="label">契約農家から<br/>仕入れる季節の食材</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="num">0(Zero)</span>
+        <span class="label">化学調味料・<br/>白砂糖の使用量</span>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#concept" data-reveal data-reveal-delay="1100">
+      <span>scroll</span>
+      <svg viewBox="0 0 14 60" aria-hidden="true"><line x1="7" y1="0" x2="7" y2="60" stroke="currentColor" stroke-width="1"/><polyline points="3,52 7,60 11,52" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- ============== MARQUEE ============== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>ROOT &nbsp;✻&nbsp; ORGANIC &nbsp;✻&nbsp; SLOW &nbsp;✻&nbsp; SEASONAL &nbsp;✻&nbsp; CRAFTED &nbsp;✻&nbsp; SOIL TO CUP &nbsp;✻&nbsp;</span>
+    <span>ROOT &nbsp;✻&nbsp; ORGANIC &nbsp;✻&nbsp; SLOW &nbsp;✻&nbsp; SEASONAL &nbsp;✻&nbsp; CRAFTED &nbsp;✻&nbsp; SOIL TO CUP &nbsp;✻&nbsp;</span>
+    <span>ROOT &nbsp;✻&nbsp; ORGANIC &nbsp;✻&nbsp; SLOW &nbsp;✻&nbsp; SEASONAL &nbsp;✻&nbsp; CRAFTED &nbsp;✻&nbsp; SOIL TO CUP &nbsp;✻&nbsp;</span>
+  </div>
+</div>
+
+
+<!-- ============== CONCEPT ============== -->
+<section id="concept" class="concept">
+  <div class="section-head" data-reveal>
+    <span class="section-num">01 — concept</span>
+    <h2 class="section-title">
+      街の中の、<br/>
+      <em>ひと粒の森。</em>
+    </h2>
+  </div>
+
+  <div class="concept__grid">
+
+    <div class="concept__visual" data-reveal>
+      <figure class="frame frame--portrait">
+        <img src="images/logo_racine_bord.png" alt="Racine の店頭に置かれた立て看板" loading="lazy" />
+      </figure>
+      <figure class="frame frame--mid">
+        <img src="images/photo-1559496417-e7f25cb247f3.png" alt="木漏れ日が落ちる店内のカウンター" loading="lazy" />
+      </figure>
+      <figure class="frame frame--small">
+        <img src="images/photo-1521017432531-fbd92d768814.png" alt="瓶に入ったハーブ" loading="lazy" />
+      </figure>
+      <span class="concept__caption">
+        <em>—</em>  Aoyama, in a quiet courtyard.
+      </span>
+    </div>
+
+    <div class="concept__copy" data-reveal data-reveal-delay="200">
+      <p class="lead">
+        Racine（ラシーヌ）は、<br/>表参道の路地裏に静かに佇む、たった14席のオーガニックカフェ。
+      </p>
+      <p>
+        喧騒から数歩入った石畳の奥に、苔むしたファサードと無垢の扉が現れます。<br/>
+        扉を押すと、土と樹皮の香り、ゆっくりと滴るネルドリップの音、そしてやわらかな西陽。<br/>
+        都会のなかに残された、ささやかな森のような場所です。
+      </p>
+      <p>
+        私たちが大切にしているのは「根」。<br/>
+        食材の生まれた土地、つくり手の想い、季節の流れ、そしてここに集う人の物語。<br/>
+        目に見えないものを、ひと皿に。
+      </p>
+
+      <ul class="concept__bullets">
+        <li>
+          <span class="bullet-num">i.</span>
+          <span>有機JAS認証の野菜と、契約農家の朝採り野菜だけを使用。</span>
+        </li>
+        <li>
+          <span class="bullet-num">ii.</span>
+          <span>白砂糖と化学調味料は一切使わず、素材そのものの甘さで仕立てる。</span>
+        </li>
+        <li>
+          <span class="bullet-num">iii.</span>
+          <span>器、家具、しつらえはすべて、国内の作家・職人と共に。</span>
+        </li>
+      </ul>
+
+      <a href="#menu" class="link-arrow">
+        <span>本日のメニューへ</span>
+        <svg viewBox="0 0 36 8" aria-hidden="true"><line x1="0" y1="4" x2="32" y2="4" stroke="currentColor" stroke-width="1"/><polyline points="28,1 35,4 28,7" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============== PHILOSOPHY (Earth/Light/Plant) ============== -->
+<section id="roots" class="roots">
+
+  <div class="section-head section-head--center" data-reveal>
+    <span class="section-num">02 — philosophy</span>
+    <h2 class="section-title">
+      <em>土・光・植物。</em><br/>
+      Three roots of Racine.
+    </h2>
+  </div>
+
+  <div class="roots__grid">
+
+    <article class="root-card root-card--earth" data-reveal>
+      <div class="root-card__num">01</div>
+      <div class="root-card__sym" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="36" fill="none" stroke="currentColor" stroke-width="1"/><path d="M14,68 Q35,55 50,68 T86,68" fill="none" stroke="currentColor" stroke-width="1"/><path d="M14,76 Q35,63 50,76 T86,76" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </div>
+      <h3 class="root-card__kanji">土</h3>
+      <p class="root-card__en">Terra — the earth that holds.</p>
+      <p class="root-card__body">
+        色の起点はテラコッタ。<br/>
+        私たちのコーヒー豆も野菜も、はじまりはひと握りの土。<br/>
+        国内19の生産者と直接契約、季節毎にメニューを提案します。
+      </p>
+    </article>
+
+    <article class="root-card root-card--light" data-reveal data-reveal-delay="150">
+      <div class="root-card__num">02</div>
+      <div class="root-card__sym" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="14" fill="none" stroke="currentColor" stroke-width="1"/><g stroke="currentColor" stroke-width="1"><line x1="50" y1="6"  x2="50" y2="22"/><line x1="50" y1="78" x2="50" y2="94"/><line x1="6"  y1="50" x2="22" y2="50"/><line x1="78" y1="50" x2="94" y2="50"/><line x1="18" y1="18" x2="30" y2="30"/><line x1="70" y1="70" x2="82" y2="82"/><line x1="82" y1="18" x2="70" y2="30"/><line x1="30" y1="70" x2="18" y2="82"/></g></svg>
+      </div>
+      <h3 class="root-card__kanji">光</h3>
+      <p class="root-card__en">Lumen — the light that nurtures.</p>
+      <p class="root-card__body">
+        南西に大きく開いた窓と、漆喰の天井。<br/>
+        午後3時、店内に差し込む木漏れ日が、私たちのインテリアの主役です。<br/>
+        照明はすべて電球色。光と影で、時間を味わう。
+      </p>
+    </article>
+
+    <article class="root-card root-card--plant" data-reveal data-reveal-delay="300">
+      <div class="root-card__num">03</div>
+      <div class="root-card__sym" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><path d="M50,90 L50,30" stroke="currentColor" stroke-width="1" fill="none"/><path d="M50,55 Q30,45 22,28 Q40,32 50,50 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M50,45 Q70,35 78,18 Q60,22 50,40 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M50,72 Q34,66 26,50 Q44,52 50,68 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M50,30 Q40,22 50,10 Q60,22 50,30 Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </div>
+      <h3 class="root-card__kanji">植物</h3>
+      <p class="root-card__en">Flora — the plants that connect.</p>
+      <p class="root-card__body">
+        フォレストグリーンの内装に、37種のハーブと観葉植物。<br/>
+        季節ごとに姿を変える店内は、それ自体がひとつの庭。<br/>
+        ハーブは料理とドリンクへ、葉は私たちの暮らしへ。
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- ============== MENU ============== -->
+<section id="menu" class="menu">
+
+  <div class="section-head" data-reveal>
+    <span class="section-num">03 — menu</span>
+    <h2 class="section-title">
+      季節の<em>９品。</em>
+    </h2>
+    <p class="section-sub">
+      Drinks、Foods、Sweets — それぞれ三品ずつ。<br/>
+      旬とともに、ひと月ごとに少しずつ表情を変えていきます。
+    </p>
+  </div>
+
+  <div class="menu__tabs" role="tablist" aria-label="メニューカテゴリ">
+    <button class="tab is-active" role="tab" aria-selected="true" data-tab="drinks">
+      <span class="tab__num">i.</span>
+      <span class="tab__name">Drinks</span>
+    </button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="foods">
+      <span class="tab__num">ii.</span>
+      <span class="tab__name">Foods</span>
+    </button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="sweets">
+      <span class="tab__num">iii.</span>
+      <span class="tab__name">Sweets</span>
+    </button>
+    <span class="tab__indicator" aria-hidden="true"></span>
+  </div>
+
+  <!-- DRINKS -->
+  <div class="menu__panel is-active" data-panel="drinks" role="tabpanel">
+    <article class="dish" data-reveal>
+      <span class="dish__num">D—01</span>
+      <figure class="dish__img">
+        <img src="images/photo-1515823064-d6e0c04616a7.png" alt="抹茶ラテ" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>京都・宇治<em>抹茶ラテ</em></h3>
+        <p>有機栽培の宇治抹茶を、低温の北海道産ミルクでゆっくりと点てて。<br/>香りを壊さない、Racineのいちばん人気。</p>
+        <div class="dish__meta">
+          <span class="tag">organic</span>
+          <span class="tag">hot / iced</span>
+          <span class="price">¥ 680</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="150">
+      <span class="dish__num">D—02</span>
+      <figure class="dish__img">
+        <img src="images/photo-1561641377-f7456d23aa9b.png" alt="コールドブリュー" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>シングルオリジン<em>コールドブリュー</em></h3>
+        <p>エチオピア・イルガチェフェの浅煎り豆を、24時間かけて静かに水出し。<br/>柑橘と紅茶を思わせる、透き通る一杯。</p>
+        <div class="dish__meta">
+          <span class="tag">single origin</span>
+          <span class="tag">iced</span>
+          <span class="price">¥ 580</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="300">
+      <span class="dish__num">D—03</span>
+      <figure class="dish__img">
+        <img src="images/photo-1571934811356-5cc061b6821f.png" alt="ハーブティー" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>自家農園の<em>ガーデンハーブティー</em></h3>
+        <p>レモングラス、カモミール、ローズマリー、ペパーミント。<br/>店内の鉢からその日の朝に摘んだ、生のハーブで淹れます。</p>
+        <div class="dish__meta">
+          <span class="tag">caffeine free</span>
+          <span class="tag">hot</span>
+          <span class="price">¥ 620</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- FOODS -->
+  <div class="menu__panel" data-panel="foods" role="tabpanel">
+    <article class="dish" data-reveal>
+      <span class="dish__num">F—01</span>
+      <figure class="dish__img">
+        <img src="images/photo-1751890893842-7807b463b344.png" alt="ガーデンサラダボウル" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>15種類の<em>ガーデンボウル</em></h3>
+        <p>朝採り野菜15種と、もち麦・キヌアの古代穀物。<br/>三種のハーブドレッシングからお選びいただけます。</p>
+        <div class="dish__meta">
+          <span class="tag">vegan ok</span>
+          <span class="tag">gluten free</span>
+          <span class="price">¥ 1,280</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="150">
+      <span class="dish__num">F—02</span>
+      <figure class="dish__img">
+        <img src="images/photo-1631311915775-e8f4250a7d4e.png" alt="アボカドトースト" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>サワードウ<em>アボカドトースト</em></h3>
+        <p>自家培養の天然酵母パンに、完熟アボカドと自家製ハーブソルト。<br/>上には、燻製ナッツとマイクロハーブをひとつまみ。</p>
+        <div class="dish__meta">
+          <span class="tag">house bread</span>
+          <span class="tag">veggie</span>
+          <span class="price">¥ 1,180</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="300">
+      <span class="dish__num">F—03</span>
+      <figure class="dish__img">
+        <img src="images/photo-1613844237701-8f3664fc2eff.png" alt="根菜のミネストローネ" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>七つの<em>根菜ミネストローネ</em></h3>
+        <p>ごぼう・人参・蓮根・大根・里芋・ビーツ・パースニップ。<br/>土から生まれた根の野菜だけで、じっくり三時間。</p>
+        <div class="dish__meta">
+          <span class="tag">slow cooked</span>
+          <span class="tag">hot</span>
+          <span class="price">¥ 1,080</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- SWEETS -->
+  <div class="menu__panel" data-panel="sweets" role="tabpanel">
+    <article class="dish" data-reveal>
+      <span class="dish__num">S—01</span>
+      <figure class="dish__img">
+        <img src="images/photo-1653491887846-781545ef38da.png" alt="ベリータルト" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>季節の<em>ベリータルト</em></h3>
+        <p>北海道産バターのサクサクのタルト生地に、国産苺・ブルーベリー・ラズベリー。<br/>白砂糖は使わず、メープルとはちみつで仕立てる。</p>
+        <div class="dish__meta">
+          <span class="tag">no refined sugar</span>
+          <span class="tag">seasonal</span>
+          <span class="price">¥ 780</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="150">
+      <span class="dish__num">S—02</span>
+      <figure class="dish__img">
+        <img src="images/photo-1676300186098-9b5ae9916e3c.png" alt="キャロットケーキ" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>素朴な<em>キャロットケーキ</em></h3>
+        <p>有機にんじんとシナモン、くるみ、レーズン。<br/>素材の甘さだけで焼き上げる、Racineの定番のひと切れ。</p>
+        <div class="dish__meta">
+          <span class="tag">whole wheat</span>
+          <span class="tag">classic</span>
+          <span class="price">¥ 680</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish" data-reveal data-reveal-delay="300">
+      <span class="dish__num">S—03</span>
+      <figure class="dish__img">
+        <img src="images/photo-1769138885085-1b3071fffb52.png" alt="メープルスコーン" loading="lazy" />
+      </figure>
+      <div class="dish__body">
+        <h3>北海道小麦の<em>メープルスコーン</em></h3>
+        <p>北海道産春よ恋小麦と、カナダ・ケベック産のメープルシロップ。<br/>外はざっくり、中はしっとり。朝のコーヒーに、ぜひ。</p>
+        <div class="dish__meta">
+          <span class="tag">morning</span>
+          <span class="tag">tea pairing</span>
+          <span class="price">¥ 420</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <p class="menu__note" data-reveal>
+    * 上記は本日の代表的なメニューです。仕入れにより、季節ごとに少しずつ変わります。<br/>
+    * 価格はすべて税込。アレルギー・食事制限についてはお気軽にお声がけください。
+  </p>
+
+</section>
+
+
+<!-- ============== PLACE ============== -->
+<section id="place" class="place">
+
+  <div class="section-head" data-reveal>
+    <span class="section-num">04 — place</span>
+    <h2 class="section-title">
+      路地の奥、<br/>
+      <em>扉の向こう側。</em>
+    </h2>
+  </div>
+
+  <div class="place__grid">
+
+    <div class="place__map" data-reveal aria-hidden="true">
+      <svg viewBox="0 0 600 600" class="map-svg">
+        <!-- ground -->
+        <rect width="600" height="600" fill="#EFE7D2"/>
+        <!-- roads (large) -->
+        <path d="M0,140 L600,140" stroke="#FAF5E4" stroke-width="40"/>
+        <path d="M0,420 L600,420" stroke="#FAF5E4" stroke-width="34"/>
+        <path d="M180,0 L180,600" stroke="#FAF5E4" stroke-width="36"/>
+        <path d="M460,0 L460,600" stroke="#FAF5E4" stroke-width="30"/>
+        <!-- alley -->
+        <path d="M260,140 Q280,260 320,300 T360,420" stroke="#FAF5E4" stroke-width="14" fill="none"/>
+        <!-- park / green block -->
+        <rect x="60" y="180" width="100" height="200" fill="#3A5F3A" opacity="0.18"/>
+        <circle cx="100" cy="240" r="22" fill="#3A5F3A" opacity="0.4"/>
+        <circle cx="135" cy="290" r="18" fill="#3A5F3A" opacity="0.4"/>
+        <circle cx="80"  cy="320" r="20" fill="#3A5F3A" opacity="0.4"/>
+        <circle cx="120" cy="350" r="16" fill="#3A5F3A" opacity="0.4"/>
+        <!-- buildings -->
+        <rect x="200" y="160" width="60" height="60" fill="#D9CFAE"/>
+        <rect x="200" y="240" width="40" height="50" fill="#D9CFAE"/>
+        <rect x="260" y="160" width="50" height="40" fill="#D9CFAE"/>
+        <rect x="260" y="220" width="40" height="50" fill="#D9CFAE"/>
+        <rect x="320" y="160" width="60" height="40" fill="#D9CFAE"/>
+        <rect x="380" y="160" width="60" height="80" fill="#D9CFAE"/>
+        <rect x="380" y="260" width="40" height="60" fill="#D9CFAE"/>
+        <rect x="200" y="440" width="70" height="60" fill="#D9CFAE"/>
+        <rect x="280" y="440" width="60" height="80" fill="#D9CFAE"/>
+        <rect x="350" y="440" width="80" height="50" fill="#D9CFAE"/>
+        <rect x="500" y="440" width="60" height="60" fill="#D9CFAE"/>
+        <rect x="480" y="160" width="80" height="80" fill="#D9CFAE"/>
+        <!-- street labels -->
+        <text x="60" y="135"  fill="#A0522D" font-family="Hanken Grotesk" font-size="13" letter-spacing="2">OMOTESANDO AVE.</text>
+        <text x="60" y="416"  fill="#A0522D" font-family="Hanken Grotesk" font-size="13" letter-spacing="2">AOYAMA DORI</text>
+        <text x="186" y="568" fill="#A0522D" font-family="Hanken Grotesk" font-size="13" letter-spacing="2" transform="rotate(-90 186,568)">KOTTO ST.</text>
+        <!-- Racine pin -->
+        <g class="map-pin">
+          <circle cx="340" cy="340" r="60" fill="none" stroke="#A0522D" stroke-width="1" stroke-dasharray="3 4"/>
+          <circle cx="340" cy="340" r="22" fill="#A0522D"/>
+          <circle cx="340" cy="340" r="6"  fill="#FAF5E4"/>
+        </g>
+        <text x="380" y="346" fill="#2A2520" font-family="Fraunces" font-size="22" font-style="italic">— Racine.</text>
+      </svg>
+    </div>
+
+    <div class="place__info" data-reveal data-reveal-delay="200">
+      <p class="place__hello">— A quiet courtyard, two minutes from Omotesando Stn.</p>
+
+      <dl class="place__list">
+        <div class="row">
+          <dt>Address</dt>
+          <dd>
+            〒150-0001<br/>
+            東京都渋谷区神宮前 5-xx-x<br/>
+            Verdure Court 1F &nbsp;<span class="muted">(架空)</span>
+          </dd>
+        </div>
+        <div class="row">
+          <dt>Access</dt>
+          <dd>
+            東京メトロ 表参道駅 A1出口より徒歩 3分<br/>
+            JR 渋谷駅 宮益坂口より徒歩 12分
+          </dd>
+        </div>
+        <div class="row">
+          <dt>Tel</dt>
+          <dd>03 — 54xx — xxxx</dd>
+        </div>
+        <div class="row">
+          <dt>Mail</dt>
+          <dd>hello@racine-cafe.tokyo</dd>
+        </div>
+        <div class="row">
+          <dt>Seats</dt>
+          <dd>14席（カウンター 6 / テーブル 8）</dd>
+        </div>
+      </dl>
+
+      <h3 class="place__hours-title">Opening Hours</h3>
+      <table class="place__hours">
+        <tr><th>Tue — Fri</th><td>8:00 — 19:00</td></tr>
+        <tr><th>Sat — Sun</th><td>9:00 — 18:00</td></tr>
+        <tr><th>Mon</th><td><span class="closed">closed — 定休日</span></td></tr>
+      </table>
+
+      <p class="place__note">
+        * ラストオーダーは閉店30分前。<br/>
+        * お席のご予約は、お電話または下記フォームより承ります。
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ============== VISIT / RESERVE ============== -->
+<section id="visit" class="visit">
+  <div class="visit__inner">
+
+    <p class="visit__eyebrow" data-reveal>05 — visit</p>
+    <h2 class="visit__title" data-reveal>
+      <em>Come, sit by the window.</em><br/>
+      <span class="visit__title-jp">ようこそ、私たちの森へ。</span>
+    </h2>
+
+    <form class="visit__form" data-reveal data-reveal-delay="150" onsubmit="event.preventDefault(); this.querySelector('.visit__sent').classList.add('is-on');">
+      <label class="field">
+        <span>Name / お名前</span>
+        <input type="text" name="name" placeholder="Yamada Hanako" required />
+      </label>
+      <label class="field">
+        <span>Date / ご来店予定日</span>
+        <input type="date" name="date" required />
+      </label>
+      <label class="field">
+        <span>Guests / 人数</span>
+        <input type="number" name="guests" min="1" max="14" placeholder="2" required />
+      </label>
+      <label class="field field--wide">
+        <span>Message / 備考</span>
+        <textarea name="message" rows="3" placeholder="アレルギー、ご希望のお席など"></textarea>
+      </label>
+      <button class="visit__submit" type="submit">
+        <span>Send a request</span>
+        <svg viewBox="0 0 36 8" aria-hidden="true"><line x1="0" y1="4" x2="32" y2="4" stroke="currentColor" stroke-width="1"/><polyline points="28,1 35,4 28,7" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </button>
+      <p class="visit__sent">— ありがとうございます。確認のメールをお送りいたします。</p>
+    </form>
+
+  </div>
+</section>
+
+
+</main>
+
+<!-- ============== FOOTER ============== -->
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <img src="images/logo_racine_color.png" alt="Racine" />
+      <p>都会のオアシス、ここに。<br/><em>An urban oasis, rooted slowly since 2024.</em></p>
+    </div>
+
+    <div class="foot__nav">
+      <h4>Pages</h4>
+      <a href="#concept">Concept</a>
+      <a href="#roots">Philosophy</a>
+      <a href="#menu">Menu</a>
+      <a href="#place">Place</a>
+      <a href="#visit">Visit</a>
+    </div>
+
+    <div class="foot__nav">
+      <h4>Connect</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Note</a>
+      <a href="#">Newsletter</a>
+      <a href="mailto:hello@racine-cafe.tokyo">hello@racine-cafe.tokyo</a>
+    </div>
+
+    <div class="foot__news">
+      <h4>Garden Letter</h4>
+      <p>季節のメニューと、農家からのたよりを月に一度。</p>
+      <form onsubmit="event.preventDefault();this.querySelector('input').value='— thank you.';">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" aria-label="購読する">→</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="foot__line">
+    <span>© 2024 — 2026 Racine organic café.  All rights reserved.</span>
+    <span>Crafted as a fictional portfolio piece.</span>
+    <span>made with ✻ in Tokyo</span>
+  </div>
+
+  <!-- HUGE WORD MARK -->
+  <div class="foot__wordmark" aria-hidden="true">RACINE</div>
+</footer>
+
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
